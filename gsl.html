@@ -11,8 +11,17 @@
       <div class="row" style="justify-content:center">
         <button id="next">Call next speaker</button>
         <button id="toggle" disabled>Start</button>
-        <button id="end" disabled>End speech</button>
+        <button id="end" disabled>End speech (yield to Dais)</button>
         <button id="cancel" class="ghost" disabled>Cancel (not counted)</button>
+      </div>
+      <div id="offer" class="banner hide"></div>
+      <div id="poi" class="banner hide">Open to Points of Information. Pause the timer while questions are asked. <button id="poioff" class="ghost">Close POIs</button></div>
+      <div id="yieldbox" class="hide">
+        <label for="ydel">Yield remaining time</label>
+        <div class="row"><select id="ydel" style="flex:1;width:auto"></select>
+        <button id="yto" class="ghost">Yield to delegate</button>
+        <button id="ypoi" class="ghost">Yield to POIs</button></div>
+        <p class="muted" id="ymsg"></p>
       </div>
       <label for="st">Speaking time (seconds)</label>
       <div class="row"><input id="st" type="number" min="10" max="600" style="width:8rem"><button id="setst" class="ghost">Set</button></div>
